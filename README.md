@@ -42,4 +42,4 @@ No additional installation is required.
 **GitHub Pages (Optional):**
 The website can be hosted using GitHub Pages.
 
-Live Website: *Add your GitHub Pages link here after deployment.*
+Live Website: https://sanskarsingh2159.github.io/capstone--Sanskar-Singh-lab5/
