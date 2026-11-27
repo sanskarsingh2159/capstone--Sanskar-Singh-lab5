@@ -39,7 +39,7 @@ The website is built using HTML5 and CSS3, with responsive layouts to support di
 
 No additional installation is required.
 
-**GitHub Pages (Optional):**
+**GitHub Pages:**
 The website can be hosted using GitHub Pages.
 
 Live Website: https://sanskarsingh2159.github.io/capstone--Sanskar-Singh-lab5/
