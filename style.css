@@ -48,25 +48,6 @@ a {
 }
 
 
-
-
-.skip-link {
-    position: absolute;
-    left: -1000px;
-    top: 0;
-    background: var(--teal);
-    color: white;
-    padding: .6rem;
-}
-
-.skip-link:focus {
-    left: 1rem;
-    z-index: 10;
-}
-
-
-
-
 .header {
     background: var(--white);
     border-bottom: 1px solid var(--line);
